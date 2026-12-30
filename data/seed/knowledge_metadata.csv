@@ -1,0 +1,15 @@
+file_path,title,category,source,version,author,updated_at
+network/wifi-connectivity.md,Wi-Fi 连接异常排查,网络故障,内部运维手册,v1.0,网络组,2026-12-01
+network/dns-failure.md,DNS 解析异常排查,网络故障,内部运维手册,v1.0,网络组,2026-12-01
+network/intranet-oa-access.md,能上网但打不开内网系统排查,网络故障,内部运维手册,v1.0,网络组,2026-12-02
+network/ip-conflict.md,IP 地址冲突与获取不到 IP 排查,网络故障,内部运维手册,v1.0,网络组,2026-12-02
+vpn/vpn-connect-failed.md,VPN 连接失败排查,远程接入,内部运维手册,v1.0,网络组,2026-12-03
+vpn/vpn-no-intranet.md,VPN 已连接但访问不了内网资源排查,远程接入,内部运维手册,v1.0,网络组,2026-12-03
+hardware/printer-offline.md,打印机离线与无法打印排查,硬件外设,服务台常见问题库,v1.0,桌面运维组,2026-12-05
+hardware/monitor-no-signal.md,显示器无信号与黑屏排查,硬件外设,服务台常见问题库,v1.0,桌面运维组,2026-12-05
+account/password-reset.md,域账号密码重置与账号锁定处理,账号权限,服务台常见问题库,v1.0,账号管理组,2026-12-08
+account/permission-application.md,业务系统权限申请与权限异常,账号权限,服务台常见问题库,v1.0,账号管理组,2026-12-08
+software/email-login-failed.md,邮箱客户端登录失败排查,应用软件,服务台常见问题库,v1.0,邮件系统组,2026-12-10
+software/browser-white-screen.md,浏览器打开系统白屏与报错排查,应用软件,服务台常见问题库,v1.0,应用支持组,2026-12-10
+system/computer-slow.md,电脑卡顿与开机慢排查,终端系统,桌面运维手册,v1.0,桌面运维组,2026-12-12
+system/blue-screen.md,系统蓝屏与自动重启排查,终端系统,桌面运维手册,v1.0,桌面运维组,2026-12-12
